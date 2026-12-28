@@ -1,0 +1,79 @@
+.topActions,#activityLink,.seller,.seller a,.profile,.dealRow,.activityTabs,.compactPart,.mailLayout aside a,#compose div,.recordTop,.recordActions,.recordActions a,.ledger dl{display:flex;align-items:center;gap:12px}
+.topActions{gap:20px}
+#activityLink{font-size:15px;font-weight:600;gap:7px;color:var(--muted)}
+#activityLink[aria-current=page],#activityLink:hover{color:var(--ink)}
+.seller,.profile{margin:22px 0 0;border-top:1px solid var(--edge);padding-top:18px;justify-content:space-between;flex-wrap:wrap}
+.avatar{display:grid;place-items:center;width:43px;height:43px;border-radius:50%;background:var(--ink);color:var(--yellow)}
+.seller button{color:var(--muted);font-size:13px}
+.seller a:hover,.recordActions a,.records h3 a:hover{color:#185789}
+.seller a>svg{width:16px}
+.profile{margin:12px 0 24px;border:0;background:white;padding:24px;border-radius:16px;justify-content:start}
+.profile h1{font-size:27px;letter-spacing:-.8px;margin:0 0 6px}
+.profile p,.compactPart small,.mailLayout small,.recordTop,.records p,.records small,#requestBox small,.activityHint{display:block;color:var(--muted);font-size:14px}
+.dealRow{margin:14px 0;flex-wrap:wrap}
+.dealRow>*{flex:1;white-space:nowrap;font-size:15px;min-height:44px}
+.sheet .detailActions{margin:10px 0 14px}
+.sheet .detailActions button:not([data-edit]){background:white;color:var(--muted);border:none;height:34px;font-size:15px}
+.sheet .detailActions button:hover{color:var(--ink)}
+.sheet .detailActions #bookmark[aria-pressed=true]{color:var(--ink)}
+.cover .stock{position:absolute;top:12px;left:10px;padding:4px 10px;font-size:12px;background:#10253fea;color:white;border-radius:6px}
+.activityTabs{margin:26px 0 0;border-bottom:1px solid var(--edge);gap:30px}
+.activityTabs a{font-weight:600;font-size:19px;color:var(--muted);padding:12px 0;border-bottom:3px solid transparent}
+.activityTabs a[aria-current=page]{border-bottom-color:var(--yellow);color:var(--ink)}
+.activityHint{margin:16px 0 22px}
+.emptyPanel{text-align:center;background:white;padding:60px 22px;border:1px solid var(--edge);border-radius:16px}
+.emptyPanel p{margin:10px auto 20px;max-width:480px;color:var(--muted)}
+.mailLayout,.records article,.ledger{background:white;border:1px solid var(--edge);border-radius:16px;overflow:hidden;overflow-wrap:anywhere}
+.mailLayout{display:grid;grid-template-columns:30% minmax(0,1fr)}
+.mailLayout aside{border-right:1px solid var(--edge);max-height:620px;overflow:auto}
+.mailLayout aside a,.compactPart{padding:18px;border-bottom:1px solid var(--edge)}
+.mailLayout aside a[aria-current=page]{background:#edf3fa;box-shadow:inset 4px 0 var(--yellow)}
+.mailLayout img,.compactPart img{width:66px;height:55px;object-fit:contain;background:white;border-radius:8px;padding:5px}
+.mailLayout p{color:var(--muted);margin:auto;text-align:center}
+.log{height:clamp(200px,43vh,380px);overflow:auto;background:#f7f9fc;padding:22px;display:flex;flex-direction:column;gap:14px}
+.bubble{max-width:78%;align-self:end;text-align:right}
+.bubble.reply{align-self:start;text-align:left}
+.bubble small{font-size:12px;margin-bottom:4px}
+.bubble div{padding:11px 16px;background:var(--ink);color:white;border-radius:15px 15px 2px 15px;text-align:left}
+.reply div{background:#e3eaf2;color:var(--ink);border-radius:15px 15px 15px 2px}
+#compose{padding:16px 20px}
+#compose label{font-size:14px;color:var(--muted)}
+#compose select{border:0;background:white;font-weight:600;color:var(--ink);margin-bottom:12px}
+#compose input,#requestBox :is(input,select){min-width:0;width:100%;border:1px solid #c5d1dc;padding:10px 14px;border-radius:9px;color:var(--ink);background:white}
+#requestBox{padding:0}
+#requestBox form{display:grid;gap:16px;padding:0 24px 24px}
+#requestBox label{display:grid;gap:7px;font-weight:600;font-size:15px;min-width:0}
+#requestBox .compactPart{padding:12px 0;overflow-wrap:anywhere;pointer-events:none}
+.recordTop{justify-content:space-between;flex-wrap:wrap}
+.recordTop b{background:#e7eff8;color:#184b7f;padding:4px 10px;border-radius:6px}
+.records{display:grid;gap:14px}
+.records article,.ledger{padding:22px 26px}
+.records h3{margin:6px 0}
+.records p{font-size:16px;margin:5px 0}
+.recordActions{margin-top:18px;flex-wrap:wrap}
+.recordActions a{margin-left:auto;font-weight:600;gap:6px}
+.ledger{background:var(--ink);color:white}
+.ledger p,.ledger small,.ledger dt{color:#cddbed}
+.ledger dl{margin:24px 0 16px;gap:24px;padding:20px 0;border-block:1px solid #ffffff33;flex-wrap:wrap}
+.ledger dl div{flex:1;min-width:170px}
+.ledger dd{margin:4px 0 0;font-weight:700;font-size:26px}
+.ledger dl div:last-child dd{color:var(--yellow)}
+@media(max-width:1190px){#activityLink span{display:none}.topActions{gap:9px}#activityLink{padding:5px}}
+@media(min-width:821px) and (max-width:920px){nav{gap:10px;font-size:14px}.topActions{gap:3px}.top .brand{font-size:18px}}
+@media(max-width:760px){
+  .mailLayout{grid-template-columns:minmax(0,1fr)}
+  .mailLayout aside{display:flex;overflow-x:auto;border-right:0}
+  .mailLayout aside a{min-width:165px;padding:10px;font-size:14px}
+  .mailLayout aside img,.mailLayout aside small{display:none}
+  .log,#compose,.records article,.ledger{padding:14px}
+  .recordActions{gap:8px}
+  .recordActions button{font-size:14px;padding:0 10px}
+  .activityTabs{gap:20px;margin-top:10px}
+  .activityTabs a{font-size:16px}
+  .cover .stock{font-size:11px;top:5px;left:5px;padding:4px 5px}
+  .seller{gap:8px}
+  .dealRow,.topActions{gap:6px}
+  .dealRow>*{padding:0 10px;font-size:14px}
+  #requestBox form{padding:0 14px 14px}
+}
+@media(max-width:370px){.brand{font-size:16px}.brand img{width:29px}.topActions{gap:1px}#create{padding:0 7px;gap:3px}}
